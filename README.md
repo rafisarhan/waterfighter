@@ -56,6 +56,18 @@ moves it up and down. LEGO pieces are used to hold the robot’s component toget
 robot also uses a camera to detect blue markings, which is installed right in front of the
 robot. The camera is used to recenter the robot and verify the result.
 ## Algorithm
+The robot goes through different switches, which are called modes. Search mode goes
+first, where it rotates 360 degrees until it sees an object t(blue markings). It then switches
+to recentering mode, where the robot prepare itself to approach by centering itself perfectly
+towards the detected object. Once it is centered, it enters approach mode. It drives
+forward until it is close enough, then it stops and moves to eraser deploy mode, where it
+lowers the eraser. Then, it enters erasing mode where it moves backward, forward, turns
+left and turns right. This is done in increments. The fifth mode is verifying mode, where it
+retracts the eraser and drives backward while also checking if there is an object in front of
+it. If there is an object, it goes back in recentering mode. If not, it goes to standby mode,
+where it turns off its camera and wheels, set the servo to 0 and wait until is pressed. There
+is also another version in which, instead of going to standby mode, the robot return to
+search mode, searching for another blue markings autonomously.
 ## Challenges
 ## Results
 ## Future Improvements
