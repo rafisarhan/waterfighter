@@ -71,4 +71,9 @@ search mode, searching for another blue markings autonomously.
 ## Challenges
 ## Results
 ## Future Improvements
+I would like to add away for the robot to recognize its boundaries and detect obstacles in
+front of it. Maybe I could add a way for it to detect when it is crossing a boundary and
+determine if its hitting an obstacle. I would also like to add a second camera and position it
+higher to be able scan farther ahead.
 ## Contributors
+Rafi Sarhan
