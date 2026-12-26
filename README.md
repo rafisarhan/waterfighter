@@ -15,6 +15,7 @@ Once the robot is finished erasing, it will use the camera to verify whether the
 ## Hardware
 • 2 Motors (Botball Motor) – Used to approach the blue marks and erase them by
 moving the robot while the eraser is lowered.
+
 • 2 servos (Botball Servo) – One servo will be used to rotate the camera 360 degrees
 to search for blue marks on the whiteboard. The second servo will be used to lower
 the eraser when preparing to erase and raise it while the robot is searching for,
