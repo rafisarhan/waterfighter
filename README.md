@@ -20,17 +20,26 @@ moving the robot while the eraser is lowered.
 to search for blue marks on the whiteboard. The second servo will be used to lower
 the eraser when preparing to erase and raise it while the robot is searching for,
 detecting, and approaching blue marks.
+
 • A controller (KIPR Controller) – Used to program and control the robot’s sensors,
 motors and servos.
+
 • A battery (Lectron Pro 6.6V Battery) – Provides power to the robot.
+
 • Eraser (Owned) – Used to erase the blue marks.
+
 • Whiteboard (Owned) – Serves as the testing surface for the robot.
+
 • Markers (Buy) – Used to create artificial water puddles on the whiteboard.
+
 • Mount and LEGO pieces (Part of Robot Kit) – Used to hold the controller and other
 parts of the robot.
+
 • Tape (Owned) - Used to attach the camera and eraser to their servos.
+
 • Ball Wheel (Part of Robot Kit) – Placed at the front of the robot to provide support
 and stability.
+
 • Camera (Logitech Camera) – Used to scan for blue marks and verify if erasing
 process was successful.
 ## Software
