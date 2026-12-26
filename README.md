@@ -43,7 +43,18 @@ and stability.
 • Camera (Logitech Camera) – Used to scan for blue marks and verify if erasing
 process was successful.
 ## Software
+C
 ## System Design
+The robot is powered by a 6.6 V battery and uses a KIPR controller to program and control
+its components. It uses two motors and metal ball at the front to rotate 360 degrees while
+searching, approaching, and recentering, as well as moving forward and backward while
+erasing and verifying. The robot would mostly drive on flat surface, hard floors such as tiles,
+concrete, or hardwood. The two motors drives the two wheels, and the ball acts as third
+wheel to help the robot turn and rotate. The robot uses an eraser as the tool to demonstrate
+drying by erasing blue marks on a whiteboard. The eraser is deployed using a servo that
+moves it up and down. LEGO pieces are used to hold the robot’s component together. The
+robot also uses a camera to detect blue markings, which is installed right in front of the
+robot. The camera is used to recenter the robot and verify the result.
 ## Algorithm
 ## Challenges
 ## Results
