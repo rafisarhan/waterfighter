@@ -5,6 +5,13 @@ WaterFighter is an autonomous robot designed to search for and detect wet floors
 
 Slipping and falling can cause severe injuries or even death. People who work in warehouses, hospitals, airports, shopping store and factories will benefit from my robot. My robot is not limited to workplaces; it is also useful in homes.
 ## Demonstration
+
+<p align="center">
+  <img src="images/side_view.jpg" width="400" alt="WaterFighter Robot">
+  <img src="images/front_view.jpg" width="400" alt="WaterFighter Robot">
+  <img src="images/side_front_view.jpg" width="400" alt="WaterFighter Robot">
+</p>
+
 ## Objective
 I’ll be using a whiteboard to represent the floor and blue
 marker mark on the whiteboard to represent the water. The robot will search the whiteboard of blue marks using a camera attached to a servo. The camera will spin 360 degrees to scan the whiteboard. When the robot detects the blue mark, it will use its motorized wheels to approach the mark and stop in front of it.
