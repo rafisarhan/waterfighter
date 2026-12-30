@@ -9,7 +9,7 @@ Slipping and falling can cause severe injuries or even death. People who work in
 <p align="center">
   <img src="images/side_view.jpg" width="400" alt="WaterFighter Robot">
   <img src="images/front_view.jpg" width="400" alt="WaterFighter Robot">
-  <img src="images/side_front_view.jpg" width="400" alt="WaterFighter Robot">
+  <img src="images/side_upper_view.jpg" width="400" alt="WaterFighter Robot">
 </p>
 
 ## Objective
