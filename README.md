@@ -62,6 +62,11 @@ drying by erasing blue marks on a whiteboard. The eraser is deployed using a ser
 moves it up and down. LEGO pieces are used to hold the robot’s component together. The
 robot also uses a camera to detect blue markings, which is installed right in front of the
 robot. The camera is used to recenter the robot and verify the result.
+
+**Flowchart**
+
+![Project Flowchart](docs/WaterFighter.vsdx)
+
 ## Algorithm
 The robot goes through different switches, which are called modes. Search mode goes
 first, where it rotates 360 degrees until it sees an object t(blue markings). It then switches
