@@ -65,7 +65,7 @@ robot. The camera is used to recenter the robot and verify the result.
 
 **Flowchart**
 
-![Project Flowchart](docs/WaterFighter.vsdx)
+![Project Flowchart](images/flowchart.png)
 
 ## Algorithm
 The robot goes through different switches, which are called modes. Search mode goes
