@@ -65,7 +65,11 @@ robot. The camera is used to recenter the robot and verify the result.
 
 **Flowchart**
 
-![Project Flowchart](images/flowchart.png)
+<p align="center">
+  <a href="images/flowchart.png" target="_blank">
+    <img src="images/flowchart.png" width="400">
+  </a>
+</p>
 
 ## Algorithm
 The robot goes through different switches, which are called modes. Search mode goes
